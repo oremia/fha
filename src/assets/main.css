@@ -1,0 +1,7 @@
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    /* 【核心修改】: 设置为范例中的深蓝色背景 */
+    background-color: #212a3e;
+    -webkit-font-smoothing: antialiased;
+}
